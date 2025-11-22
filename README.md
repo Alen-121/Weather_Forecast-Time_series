@@ -64,22 +64,6 @@ This project implements and compares five different forecasting models to predic
 
 . Download dataset from [Kaggle](https://www.kaggle.com/datasets/noaa/noaa-global-surface-summary-of-the-day)
 
-## 💻 Usage
-
-```python
-# Import necessary functions
-from src.models import arima_model, deep_learning_models, prophet_model
-from src.preprocessing import preprocess_data
-
-# Load and preprocess data
-df = preprocess_data('data/raw/kerala_weather.csv')
-
-# Train LSTM model
-lstm_results = deep_learning_models(df, model_type='LSTM')
-
-# View predictions
-print(lstm_results['metrics'])
-```
 
 ## 🎓 Key Challenges Overcome
 
